@@ -1,0 +1,5 @@
+{
+  "name": "gestor-de-tareas",
+  "description": "Funcionalidades del gestor de tareas:\n\t- 1. Crear tareas.\n\t- 2. Editar tareas.\n\t- 3. Marcar tareas como completadas.\n\t- 4. Eliminar tareas.\n\t- 5. Filtrar tareas (todas / completadas / pendientes).\n\t- 6. Persistencia en el LocalStorage (almacenamiento local en el navegador).\n    - 7. Diseño responsive.\n    - 8. Feedback visual (hovers, focus, estados, etc).\n",
+  "requestFramePermissions": []
+}
